@@ -6,7 +6,7 @@ lost, or taken by something that broke into the box.
 
 Made by **JadaDev** (**JADOVEX**).
 
-![LL Controller screenshot](screenshot.png)
+![LL Controller screenshot](Screenshot.png)
 
 > **In one line:** you run a small agent (the *Receiver*) on your server; from your own computer
 > you open the *Controller*, type the server's IP and one password that only you know, and you're

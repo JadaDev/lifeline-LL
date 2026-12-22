@@ -9,7 +9,7 @@ Made by **JadaDev** (**JADOVEX**).
 > **In one line:** you run a small agent (the *Receiver*) on your server; from your own computer
 > you open the *Controller*, type the server's IP and one password that only you know, and you're
 > in — even at the Windows sign-in screen. The connection is **direct and end-to-end encrypted**.
-> Nothing is sent to JadaDev, to Anthropic/Claude, or to anyone else. There is **no backdoor**.
+> Nothing is sent to JadaDev, to Anthropic/Claude (Yes We Chillin with Claude Code) It's making Miracles, or to anyone else. There is **no backdoor**.
 
 ---
 

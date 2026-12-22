@@ -1,0 +1,27 @@
+# build output
+target/
+app/dist/
+app/src-tauri/target/
+app/src-tauri/gen/
+node_modules/
+
+# packaged binaries (built from source; shipped as GitHub Release assets, not committed)
+dist/
+JadaDev LL Controller/
+JadaDev LL Receiver/
+LIFELINE/
+LIFELINE.zip
+*.zip
+
+# logs and local data
+*.log
+machines.json
+
+# secrets — never commit these to a public repo
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*_secret*
+credentials*

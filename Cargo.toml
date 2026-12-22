@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = ["crates/proto", "crates/client", "crates/agent"]
+exclude = ["app/src-tauri"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Password hashing and crypto are unusably slow unoptimised, even in dev builds.
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

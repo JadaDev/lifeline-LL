@@ -1,0 +1,8 @@
+# The "serial" setting is the published workaround for RUSTSEC-2026-0620, a bug in the
+# AVX-512 code of curve25519-dalek that only nightly compilers would include.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["--cfg", "curve25519_dalek_backend=\"serial\"", "-C", "target-feature=+crt-static"]
+
+[target.x86_64-unknown-linux-musl]
+linker = "rust-lld"
+rustflags = ["--cfg", "curve25519_dalek_backend=\"serial\"", "-C", "link-self-contained=yes", "-C", "linker-flavor=ld.lld"]
